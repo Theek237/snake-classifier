@@ -1,0 +1,742 @@
+{
+  "18": {
+    "label_id": 0,
+    "binomial": "Agkistrodon contortrix",
+    "poisonous": true
+  },
+  "20": {
+    "label_id": 1,
+    "binomial": "Agkistrodon piscivorus",
+    "poisonous": true
+  },
+  "25": {
+    "label_id": 2,
+    "binomial": "Ahaetulla nasuta",
+    "poisonous": false
+  },
+  "26": {
+    "label_id": 3,
+    "binomial": "Ahaetulla prasina",
+    "poisonous": false
+  },
+  "52": {
+    "label_id": 4,
+    "binomial": "Austrelaps superbus",
+    "poisonous": true
+  },
+  "57": {
+    "label_id": 5,
+    "binomial": "Bitis arietans",
+    "poisonous": true
+  },
+  "60": {
+    "label_id": 6,
+    "binomial": "Boa constrictor",
+    "poisonous": false
+  },
+  "73": {
+    "label_id": 7,
+    "binomial": "Boiga kraepelini",
+    "poisonous": false
+  },
+  "83": {
+    "label_id": 8,
+    "binomial": "Bothriechis schlegelii",
+    "poisonous": true
+  },
+  "87": {
+    "label_id": 9,
+    "binomial": "Bothrops asper",
+    "poisonous": true
+  },
+  "88": {
+    "label_id": 10,
+    "binomial": "Bothrops atrox",
+    "poisonous": true
+  },
+  "95": {
+    "label_id": 11,
+    "binomial": "Bungarus caeruleus",
+    "poisonous": true
+  },
+  "96": {
+    "label_id": 12,
+    "binomial": "Bungarus fasciatus",
+    "poisonous": true
+  },
+  "97": {
+    "label_id": 13,
+    "binomial": "Bungarus multicinctus",
+    "poisonous": true
+  },
+  "110": {
+    "label_id": 14,
+    "binomial": "Causus rhombeatus",
+    "poisonous": true
+  },
+  "111": {
+    "label_id": 15,
+    "binomial": "Cemophora coccinea",
+    "poisonous": false
+  },
+  "113": {
+    "label_id": 16,
+    "binomial": "Cerberus rynchops",
+    "poisonous": false
+  },
+  "114": {
+    "label_id": 17,
+    "binomial": "Cerastes cerastes",
+    "poisonous": true
+  },
+  "122": {
+    "label_id": 18,
+    "binomial": "Chrysopelea ornata",
+    "poisonous": false
+  },
+  "124": {
+    "label_id": 19,
+    "binomial": "Coluber constrictor",
+    "poisonous": false
+  },
+  "135": {
+    "label_id": 20,
+    "binomial": "Coronella austriaca",
+    "poisonous": false
+  },
+  "140": {
+    "label_id": 21,
+    "binomial": "Crotalus atrox",
+    "poisonous": true
+  },
+  "141": {
+    "label_id": 22,
+    "binomial": "Crotalus durissus",
+    "poisonous": true
+  },
+  "142": {
+    "label_id": 23,
+    "binomial": "Crotalus horridus",
+    "poisonous": true
+  },
+  "143": {
+    "label_id": 24,
+    "binomial": "Crotalus molossus",
+    "poisonous": true
+  },
+  "144": {
+    "label_id": 25,
+    "binomial": "Crotalus ruber",
+    "poisonous": true
+  },
+  "145": {
+    "label_id": 26,
+    "binomial": "Crotalus scutulatus",
+    "poisonous": true
+  },
+  "146": {
+    "label_id": 27,
+    "binomial": "Crotalus viridis",
+    "poisonous": true
+  },
+  "155": {
+    "label_id": 28,
+    "binomial": "Daboia russelii",
+    "poisonous": true
+  },
+  "158": {
+    "label_id": 29,
+    "binomial": "Dendroaspis angusticeps",
+    "poisonous": true
+  },
+  "159": {
+    "label_id": 30,
+    "binomial": "Dendroaspis jamesoni",
+    "poisonous": true
+  },
+  "162": {
+    "label_id": 31,
+    "binomial": "Dendroaspis polylepis",
+    "poisonous": true
+  },
+  "163": {
+    "label_id": 32,
+    "binomial": "Dendroaspis viridis",
+    "poisonous": true
+  },
+  "172": {
+    "label_id": 33,
+    "binomial": "Dispholidus typus",
+    "poisonous": true
+  },
+  "175": {
+    "label_id": 34,
+    "binomial": "Drymarchon corais",
+    "poisonous": false
+  },
+  "178": {
+    "label_id": 35,
+    "binomial": "Drymobius margaritiferus",
+    "poisonous": false
+  },
+  "191": {
+    "label_id": 36,
+    "binomial": "Echis carinatus",
+    "poisonous": true
+  },
+  "193": {
+    "label_id": 37,
+    "binomial": "Echis ocellatus",
+    "poisonous": true
+  },
+  "198": {
+    "label_id": 38,
+    "binomial": "Elaphe carinata",
+    "poisonous": false
+  },
+  "199": {
+    "label_id": 39,
+    "binomial": "Elaphe climacophora",
+    "poisonous": false
+  },
+  "202": {
+    "label_id": 40,
+    "binomial": "Elaphe obsoleta",
+    "poisonous": false
+  },
+  "203": {
+    "label_id": 41,
+    "binomial": "Elaphe quatuorlineata",
+    "poisonous": false
+  },
+  "204": {
+    "label_id": 42,
+    "binomial": "Elaphe radiata",
+    "poisonous": false
+  },
+  "206": {
+    "label_id": 43,
+    "binomial": "Elaphe taeniura",
+    "poisonous": false
+  },
+  "210": {
+    "label_id": 44,
+    "binomial": "Epicrates cenchria",
+    "poisonous": false
+  },
+  "215": {
+    "label_id": 45,
+    "binomial": "Eunectes murinus",
+    "poisonous": false
+  },
+  "220": {
+    "label_id": 46,
+    "binomial": "Farancia abacura",
+    "poisonous": false
+  },
+  "221": {
+    "label_id": 47,
+    "binomial": "Farancia erytrogramma",
+    "poisonous": false
+  },
+  "224": {
+    "label_id": 48,
+    "binomial": "Gonyosoma oxycephalum",
+    "poisonous": false
+  },
+  "228": {
+    "label_id": 49,
+    "binomial": "Helicops leopardinus",
+    "poisonous": false
+  },
+  "240": {
+    "label_id": 50,
+    "binomial": "Heterodon nasicus",
+    "poisonous": false
+  },
+  "241": {
+    "label_id": 51,
+    "binomial": "Heterodon platirhinos",
+    "poisonous": false
+  },
+  "255": {
+    "label_id": 52,
+    "binomial": "Hydrophis cyanocinctus",
+    "poisonous": true
+  },
+  "258": {
+    "label_id": 53,
+    "binomial": "Hydrophis platurus",
+    "poisonous": true
+  },
+  "270": {
+    "label_id": 54,
+    "binomial": "Imantodes cenchoa",
+    "poisonous": false
+  },
+  "280": {
+    "label_id": 55,
+    "binomial": "Lampropeltis californiae",
+    "poisonous": false
+  },
+  "281": {
+    "label_id": 56,
+    "binomial": "Lampropeltis getula",
+    "poisonous": false
+  },
+  "282": {
+    "label_id": 57,
+    "binomial": "Lampropeltis triangulum",
+    "poisonous": false
+  },
+  "284": {
+    "label_id": 58,
+    "binomial": "Lampropeltis zonata",
+    "poisonous": false
+  },
+  "287": {
+    "label_id": 59,
+    "binomial": "Langaha madagascariensis",
+    "poisonous": false
+  },
+  "291": {
+    "label_id": 60,
+    "binomial": "Laticauda colubrina",
+    "poisonous": true
+  },
+  "293": {
+    "label_id": 61,
+    "binomial": "Laticauda semifasciata",
+    "poisonous": true
+  },
+  "297": {
+    "label_id": 62,
+    "binomial": "Leptodeira septentrionalis",
+    "poisonous": false
+  },
+  "300": {
+    "label_id": 63,
+    "binomial": "Leptophis ahaetulla",
+    "poisonous": false
+  },
+  "305": {
+    "label_id": 64,
+    "binomial": "Lichanura trivirgata",
+    "poisonous": false
+  },
+  "307": {
+    "label_id": 65,
+    "binomial": "Liochlorophis vernalis",
+    "poisonous": false
+  },
+  "309": {
+    "label_id": 66,
+    "binomial": "Liophis poecilogyrus",
+    "poisonous": false
+  },
+  "315": {
+    "label_id": 67,
+    "binomial": "Lycodon aulicus",
+    "poisonous": false
+  },
+  "319": {
+    "label_id": 68,
+    "binomial": "Lycodon capucinus",
+    "poisonous": false
+  },
+  "321": {
+    "label_id": 69,
+    "binomial": "Lycodon effraenis",
+    "poisonous": false
+  },
+  "335": {
+    "label_id": 70,
+    "binomial": "Masticophis flagellum",
+    "poisonous": false
+  },
+  "338": {
+    "label_id": 71,
+    "binomial": "Masticophis lateralis",
+    "poisonous": false
+  },
+  "340": {
+    "label_id": 72,
+    "binomial": "Micrurus fulvius",
+    "poisonous": true
+  },
+  "341": {
+    "label_id": 73,
+    "binomial": "Micrurus lemniscatus",
+    "poisonous": true
+  },
+  "342": {
+    "label_id": 74,
+    "binomial": "Micrurus nigrocinctus",
+    "poisonous": true
+  },
+  "344": {
+    "label_id": 75,
+    "binomial": "Morelia spilota",
+    "poisonous": false
+  },
+  "345": {
+    "label_id": 76,
+    "binomial": "Morelia viridis",
+    "poisonous": false
+  },
+  "347": {
+    "label_id": 77,
+    "binomial": "Naja atra",
+    "poisonous": true
+  },
+  "348": {
+    "label_id": 78,
+    "binomial": "Naja kaouthia",
+    "poisonous": true
+  },
+  "349": {
+    "label_id": 79,
+    "binomial": "Naja mossambica",
+    "poisonous": true
+  },
+  "350": {
+    "label_id": 80,
+    "binomial": "Naja naja",
+    "poisonous": true
+  },
+  "351": {
+    "label_id": 81,
+    "binomial": "Naja nigricollis",
+    "poisonous": true
+  },
+  "352": {
+    "label_id": 82,
+    "binomial": "Naja oxiana",
+    "poisonous": true
+  },
+  "353": {
+    "label_id": 83,
+    "binomial": "Naja philippinensis",
+    "poisonous": true
+  },
+  "354": {
+    "label_id": 84,
+    "binomial": "Naja samarensis",
+    "poisonous": true
+  },
+  "355": {
+    "label_id": 85,
+    "binomial": "Naja siamensis",
+    "poisonous": true
+  },
+  "356": {
+    "label_id": 86,
+    "binomial": "Naja sputatrix",
+    "poisonous": true
+  },
+  "357": {
+    "label_id": 87,
+    "binomial": "Nerodia fasciata",
+    "poisonous": false
+  },
+  "358": {
+    "label_id": 88,
+    "binomial": "Nerodia rhombifer",
+    "poisonous": false
+  },
+  "359": {
+    "label_id": 89,
+    "binomial": "Nerodia sipedon",
+    "poisonous": false
+  },
+  "363": {
+    "label_id": 90,
+    "binomial": "Notechis scutatus",
+    "poisonous": true
+  },
+  "366": {
+    "label_id": 91,
+    "binomial": "Oligodon formosanus",
+    "poisonous": false
+  },
+  "371": {
+    "label_id": 92,
+    "binomial": "Ophiophagus hannah",
+    "poisonous": true
+  },
+  "374": {
+    "label_id": 93,
+    "binomial": "Oxybelis aeneus",
+    "poisonous": false
+  },
+  "376": {
+    "label_id": 94,
+    "binomial": "Oxyuranus microlepidotus",
+    "poisonous": true
+  },
+  "377": {
+    "label_id": 95,
+    "binomial": "Oxyuranus scutellatus",
+    "poisonous": true
+  },
+  "381": {
+    "label_id": 96,
+    "binomial": "Pantherophis guttatus",
+    "poisonous": false
+  },
+  "382": {
+    "label_id": 97,
+    "binomial": "Pantherophis obsoletus",
+    "poisonous": false
+  },
+  "383": {
+    "label_id": 98,
+    "binomial": "Pantherophis spiloides",
+    "poisonous": false
+  },
+  "386": {
+    "label_id": 99,
+    "binomial": "Pelamis platura",
+    "poisonous": true
+  },
+  "391": {
+    "label_id": 100,
+    "binomial": "Philodryas olfersii",
+    "poisonous": false
+  },
+  "399": {
+    "label_id": 101,
+    "binomial": "Pituophis catenifer",
+    "poisonous": false
+  },
+  "400": {
+    "label_id": 102,
+    "binomial": "Pituophis melanoleucus",
+    "poisonous": false
+  },
+  "403": {
+    "label_id": 103,
+    "binomial": "Platyceps najadum",
+    "poisonous": false
+  },
+  "408": {
+    "label_id": 104,
+    "binomial": "Pseudechis australis",
+    "poisonous": true
+  },
+  "409": {
+    "label_id": 105,
+    "binomial": "Pseudechis porphyriacus",
+    "poisonous": true
+  },
+  "411": {
+    "label_id": 106,
+    "binomial": "Pseudonaja textilis",
+    "poisonous": true
+  },
+  "413": {
+    "label_id": 107,
+    "binomial": "Python bivittatus",
+    "poisonous": false
+  },
+  "414": {
+    "label_id": 108,
+    "binomial": "Python molurus",
+    "poisonous": false
+  },
+  "415": {
+    "label_id": 109,
+    "binomial": "Python regius",
+    "poisonous": false
+  },
+  "416": {
+    "label_id": 110,
+    "binomial": "Python reticulatus",
+    "poisonous": false
+  },
+  "417": {
+    "label_id": 111,
+    "binomial": "Python sebae",
+    "poisonous": false
+  },
+  "420": {
+    "label_id": 112,
+    "binomial": "Regina septemvittata",
+    "poisonous": false
+  },
+  "424": {
+    "label_id": 113,
+    "binomial": "Rhabdophis tigrinus",
+    "poisonous": true
+  },
+  "430": {
+    "label_id": 114,
+    "binomial": "Rhinocheilus lecontei",
+    "poisonous": false
+  },
+  "435": {
+    "label_id": 115,
+    "binomial": "Sibon nebulatus",
+    "poisonous": false
+  },
+  "437": {
+    "label_id": 116,
+    "binomial": "Sistrurus catenatus",
+    "poisonous": true
+  },
+  "438": {
+    "label_id": 117,
+    "binomial": "Sistrurus miliarius",
+    "poisonous": true
+  },
+  "440": {
+    "label_id": 118,
+    "binomial": "Spalerosophis diadema",
+    "poisonous": false
+  },
+  "445": {
+    "label_id": 119,
+    "binomial": "Spilotes pullatus",
+    "poisonous": false
+  },
+  "449": {
+    "label_id": 120,
+    "binomial": "Storeria dekayi",
+    "poisonous": false
+  },
+  "450": {
+    "label_id": 121,
+    "binomial": "Storeria occipitomaculata",
+    "poisonous": false
+  },
+  "457": {
+    "label_id": 122,
+    "binomial": "Tantilla coronata",
+    "poisonous": false
+  },
+  "460": {
+    "label_id": 123,
+    "binomial": "Thamnophis elegans",
+    "poisonous": false
+  },
+  "461": {
+    "label_id": 124,
+    "binomial": "Thamnophis marcianus",
+    "poisonous": false
+  },
+  "462": {
+    "label_id": 125,
+    "binomial": "Thamnophis proximus",
+    "poisonous": false
+  },
+  "463": {
+    "label_id": 126,
+    "binomial": "Thamnophis radix",
+    "poisonous": false
+  },
+  "464": {
+    "label_id": 127,
+    "binomial": "Thamnophis sauritus",
+    "poisonous": false
+  },
+  "465": {
+    "label_id": 128,
+    "binomial": "Thamnophis sirtalis",
+    "poisonous": false
+  },
+  "470": {
+    "label_id": 129,
+    "binomial": "Tiliqua scincoides",
+    "poisonous": false
+  },
+  "476": {
+    "label_id": 130,
+    "binomial": "Trimorphodon biscutatus",
+    "poisonous": false
+  },
+  "480": {
+    "label_id": 131,
+    "binomial": "Tropidoclonion lineatum",
+    "poisonous": false
+  },
+  "483": {
+    "label_id": 132,
+    "binomial": "Tropidolaemus wagleri",
+    "poisonous": true
+  },
+  "490": {
+    "label_id": 133,
+    "binomial": "Vipera ammodytes",
+    "poisonous": true
+  },
+  "491": {
+    "label_id": 134,
+    "binomial": "Vipera aspis",
+    "poisonous": true
+  },
+  "492": {
+    "label_id": 135,
+    "binomial": "Vipera berus",
+    "poisonous": true
+  },
+  "493": {
+    "label_id": 136,
+    "binomial": "Vipera latastei",
+    "poisonous": true
+  },
+  "494": {
+    "label_id": 137,
+    "binomial": "Vipera ursinii",
+    "poisonous": true
+  },
+  "497": {
+    "label_id": 138,
+    "binomial": "Virginia striatula",
+    "poisonous": false
+  },
+  "499": {
+    "label_id": 139,
+    "binomial": "Virginia valeriae",
+    "poisonous": false
+  },
+  "544": {
+    "label_id": 140,
+    "binomial": "Xenodon rabdocephalus",
+    "poisonous": false
+  },
+  "578": {
+    "label_id": 141,
+    "binomial": "Boiga dendrophila",
+    "poisonous": false
+  },
+  "618": {
+    "label_id": 142,
+    "binomial": "Natrix natrix",
+    "poisonous": false
+  },
+  "641": {
+    "label_id": 143,
+    "binomial": "Natrix tessellata",
+    "poisonous": false
+  },
+  "691": {
+    "label_id": 144,
+    "binomial": "Ptyas mucosa",
+    "poisonous": false
+  },
+  "710": {
+    "label_id": 145,
+    "binomial": "Coelognathus radiatus",
+    "poisonous": false
+  },
+  "746": {
+    "label_id": 146,
+    "binomial": "Vipera xanthina",
+    "poisonous": true
+  },
+  "751": {
+    "label_id": 147,
+    "binomial": "Xenochrophis piscator",
+    "poisonous": false
+  }
+}
